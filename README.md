@@ -45,7 +45,7 @@ pip install python-docx matplotlib
 Terminal veya VS Code üzerinden proje klasörüne gidip şu komutu çalıştırın:
 
 ```bash
-python finansal_oran_analizi_gui.py
+python finansal_oran_analizi_bilanco.py
 ```
 
 ### 3. Windows Uygulaması (`.exe`) Olarak Paketleme (Opsiyonel)
