@@ -53,7 +53,7 @@ Python kurulu olmayan bilgisayarlarda çift tıklayarak çalıştırmak istersen
 
 ```bash
 pip install pyinstaller
-pyinstaller --onefile --windowed finansal_oran_analizi_gui.py
+pyinstaller --onefile --windowed finansal_oran_analizi_bilanco.py
 ```
 
 ## Kullanım Adımları
